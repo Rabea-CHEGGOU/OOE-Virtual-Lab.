@@ -68,7 +68,11 @@ _To be completed by the Project Leader:_
 
 > **Instruction for Project Leaders:** Once you have activated **GitHub Pages** in your settings, replace the URL below with your actual live link.
 
-[🚀 Click here to view the Interactive Simulation](https://your-username.github.io/your-repo-name/)
+## This is the link to the laser game website: [https://stalwart-yeot-d23524.netlify.app/](https://stalwart-yeot-d23524.netlify.app/)
+
+🌐 **Live Website**
+
+## This is the link to the signal interceptor game website: [Open the website](https://celebrated-trifle-fb6c47.netlify.app/)
 
 ---
 
