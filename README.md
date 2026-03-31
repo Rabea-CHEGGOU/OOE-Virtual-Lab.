@@ -1,8 +1,9 @@
 # 🔬 OOE VIRTUAL LABORATORY: OPTICAL & EM SYSTEMS
+
 **Institution:** National Higher School of Advanced Technologies (ENSTA)  
 **Module:** Physics / Computer Vision  
 **Academic Year:** 2025–2026  
-**Supervisor:** Dr. CHEGGOU Rabéa  
+**Supervisor:** Dr. CHEGGOU Rabéa
 
 ---
 
@@ -11,35 +12,44 @@
 ---
 
 ## 👥 TEAM IDENTIFICATION
-*To be completed by the Project Leader:*
-- **Project Leader:** [Full Name]
-- **Group Number:** [e.g., G1, G2...]
-- **Team Members:**
-  1. [Name 1]
-  2. [Name 2]
-  3. [Name 3]
+
+_To be completed by the Project Leader:_
+
+- **Project Leader:** ARAR BOUCHRA MANEL
+- **Group Number:** GA1
+
+## Team Members
+
+1. BENLOULOU Nadjah Cirine
+2. HASSANI Ines
+3. DOUKANI Nourelhouda
+4. KOUDECHE Ahlem
 
 ---
 
 ## 📂 PROJECT THEMES
 
 ### Theme 1: Physics of Refraction & Engineering Applications
-* Geometric modeling of refraction (Snell-Descartes laws).
-* Apparent depth phenomena and underwater robotic guidance.
-* Fiber optics: Critical angles and total internal reflection.
+
+- Geometric modeling of refraction (Snell-Descartes laws).
+- Apparent depth phenomena and underwater robotic guidance.
+- Fiber optics: Critical angles and total internal reflection.
 
 ### Theme 2: Biophysics of Vision & Optical Correction
-* Modeling the human eye (Relaxed vs. Accommodated).
-* Physiological causes of Myopia and corrective lens simulations.
+
+- Modeling the human eye (Relaxed vs. Accommodated).
+- Physiological causes of Myopia and corrective lens simulations.
 
 ### Theme 3: Advanced Projection & Surveillance Systems
-* Ray tracing for video projectors and image inversion.
-* Wide-angle visualization through door peepholes (-10D lenses).
+
+- Ray tracing for video projectors and image inversion.
+- Wide-angle visualization through door peepholes (-10D lenses).
 
 ### Theme 4: EM Waves, Interference & Diffraction
-* Wave propagation and Electromagnetic spectrum.
-* Modeling Young’s double-slit interference patterns.
-* Diffraction impact on resolution in Computer Vision.
+
+- Wave propagation and Electromagnetic spectrum.
+- Modeling Young’s double-slit interference patterns.
+- Diffraction impact on resolution in Computer Vision.
 
 ---
 
@@ -52,9 +62,10 @@
 3. **Upload:** Push your HTML/JS simulations and technical documentation to your fork.
 4. **GitHub Pages:** Activate "GitHub Pages" in your settings to make your simulation live.
 5. **Final Link:** Share your repository URL with Dr. Cheggou for final archiving.
-6. ---
+6. ***
 
 ## 🔗 LIVE DEMO
+
 > **Instruction for Project Leaders:** Once you have activated **GitHub Pages** in your settings, replace the URL below with your actual live link.
 
 [🚀 Click here to view the Interactive Simulation](https://your-username.github.io/your-repo-name/)
@@ -62,4 +73,5 @@
 ---
 
 ---
+
 **Thank you for your professional contribution!**
