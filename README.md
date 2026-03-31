@@ -70,9 +70,9 @@ _To be completed by the Project Leader:_
 
 ## This is the link to the laser game website: [https://stalwart-yeot-d23524.netlify.app/](https://stalwart-yeot-d23524.netlify.app/)
 
-🌐 **Live Website**
-
 ## This is the link to the signal interceptor game website: [Open the website](https://celebrated-trifle-fb6c47.netlify.app/)
+
+## the fish game need to be downloaded as it's a python file
 
 ---
 
